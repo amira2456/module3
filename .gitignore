@@ -1,0 +1,5 @@
+# Fichiers à ne jamais publier sur GitHub
+node_modules/
+donnees/
+dist/
+.env

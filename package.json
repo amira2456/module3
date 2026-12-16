@@ -1,0 +1,16 @@
+{
+  "name": "wks-j3-paiement",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Workshop J3 — Système de paiement multi-méthodes, extensible sans modifier le code existant",
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "7.0.2"
+  }
+}
